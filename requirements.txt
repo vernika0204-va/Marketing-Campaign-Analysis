@@ -1,0 +1,19 @@
+pandas>=1.3
+numpy>=1.21
+scikit-learn>=1.0
+imbalanced-learn
+joblib
+xgboost
+lightgbm
+statsmodels
+pmdarima
+matplotlib
+seaborn
+plotly
+streamlit
+pyarrow
+jinja2
+pytest
+
+# Optional (LSTM) - may be large; install only if needed
+# tensorflow
